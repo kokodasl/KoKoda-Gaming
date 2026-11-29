@@ -1,5 +1,4 @@
 Yoshi|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/NES/yoshi.nes
-Tetris|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/NES/tetris.nes
 Super Mario Bros.|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/NES/Super%20Mario%20Bros.%20%28World%29.nes
 Super Mario Bros. 2|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/NES/SuperMarioBros2.nes
 Super Mario Bros. 3|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/NES/SuperMarioBros3.nes
