@@ -1,1 +1,12 @@
+Banjo-Kazooie|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Banjo%20Kazooie.z64
+Batman Beyond - Return of the Joker|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Batman%20Beyond%20-%20Return%20of%20the%20Joker%20%28U%29%20%5B%21%5D.z64
+Castlevania|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Castlevania%20%28U%29%20%28V1.2%29%20%5B%21%5D.z64
+Cruis'n USA|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Cruis%27n%20USA%20%28U%29%20%28V1.2%29%20%5B%21%5D.z64
+Doom 64|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Doom%2064.z64
+Duke Nukem 64|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Duke%20Nukem%2064%20%28U%29%20%5B%21%5D.z64
+GoldenEye 007|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/GoldenEye%20007.z64
+Mario Kart 64|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Mario%20Kart%2064.z64
+Rugrats in Paris - The Movie|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Rugrats%20in%20Paris%20-%20The%20Movie%20%28U%29%20%5B%21%5D.z64
 Super Mario 64|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Super%20Mario%2064.z64
+Tony Hawk's Pro Skater|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Tony%20Hawk%27s%20Pro%20Skater%20%28U%29%20%28V1.1%29%20%5B%21%5D.z64
+Wave Race 64|https://raw.githubusercontent.com/kokodasl/KoKoda-Gaming/main/N64/Wave%20Race%2064%20Kawasaki%20Jet%20Ski.z64
